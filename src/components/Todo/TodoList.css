@@ -1,0 +1,73 @@
+.container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.form {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #aaa;
+    margin-right: 10px;
+}
+
+.button {
+    padding: 10px 20px;
+    background: #e8992c;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.main-text {
+    margin: 20px auto;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    background: #424141;
+}
+
+.item.done {
+    background: #424141;
+}
+
+.item span {
+    margin-left: 10px;
+    flex: 1;
+}
+
+.item.done span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.delete {
+    background: #dcd935;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.stats {
+    background: #43535a;
+    padding: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.empty {
+    text-align: center;
+    color: #777;
+    padding: 40px;
+}

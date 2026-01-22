@@ -1,0 +1,17 @@
+.header {
+    background: #e8992c;
+    padding: 20px;
+    border-bottom: 2px solid #ccc;
+}
+
+.header h1 {
+    margin: 0;
+    color: #222;
+    display: grid;
+    place-items: center;
+}
+
+.header p {
+    color: #555;
+    margin-top: 5px;
+}
