@@ -20,7 +20,6 @@ function TodoList() {
         }
     }, []);
 
-    // Сохранение в localStorage
     useEffect(() => {
         localStorage.setItem('tasks', JSON.stringify(tasks));
     }, [tasks]);
